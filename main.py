@@ -3,4 +3,4 @@ print("a7la mohndsa f el donia")
 name="eman"
 print("hi "+name)
 print("pushed to github successfully!")
-print("version from local PC")
+print("version from GitHub")
